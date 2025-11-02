@@ -57,6 +57,10 @@ url = "/"
 name = "posts"
 url = "/posts"
 
+[[params.menu]]
+name = "portfolio"
+url = "https://www.wahlberger.dev"
+
 # Syntax highlight on code blocks
 [markup]
 [markup.highlight]
