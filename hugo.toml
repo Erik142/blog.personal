@@ -1,3 +1,77 @@
-baseURL = 'https://example.org/'
+baseURL = 'blog.wahlberger.dev'
 languageCode = 'en-us'
-title = 'My New Hugo Site'
+title = 'blog.wahlberger.dev'
+theme = 'typo'
+
+[params]
+# Meta description
+description = "A Tech Blog"
+
+# Appearance settings
+theme = 'auto'
+colorPalette = 'default'
+hideHeader = false
+
+# Intro on main page, content is markdown
+homeIntroTitle = 'Hi!'
+homeIntroContent = """
+I am an Embedded Software Engineer from Sweden, specializing in Embedded Linux
+and U-boot Development. I am interested in all things embedded, and I have a
+passion for the intersection between embedded development, DevOps and Testing.
+
+In this blog you will find posts about my personal projects, usually a mix of
+embedded software development, Linux server administration and cloud-native
+software development.
+"""
+
+# Collection to display on home
+homeCollectionTitle = 'Posts'
+homeCollection = 'posts'
+
+# Lists parameters
+paginationSize = 100
+listSummaries = true
+listDateFormat = '2 Jan 2006'
+
+# Breadcrumbs
+[params.breadcrumbs]
+enabled = true
+showCurrentPage = true
+home = "Home"
+
+# Social icons
+[[params.social]]
+name = "linkedin"
+url = "https://www.linkedin.com/in/erikwahlberger"
+
+[[params.social]]
+name = "github"
+url = "https://github.com/Erik142"
+
+# Main menu pages
+[[params.menu]]
+name = "home"
+url = "/"
+
+[[params.menu]]
+name = "posts"
+url = "/posts"
+
+[[params.menu]]
+name = "about"
+url = "/about"
+
+# Syntax highlight on code blocks
+[markup]
+[markup.highlight]
+style = 'algol'
+
+# Giscus comments
+[params.giscus]
+enable = false
+repo = "user/repo"
+repoid = "repoId"
+category = "General"
+categoryid = "categoryId"
+mapping = "pathname"
+theme = "preferred_color_scheme"
